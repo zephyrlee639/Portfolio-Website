@@ -1,0 +1,125 @@
+<Beat n="01" label="Context" id="context" title="An emotion app that gives something back">
+
+Aura is an iOS app that reads your emotional state and reflects it back as something you can act on — not another grid of mood faces, but a real-time, AI-read picture of how you're doing and what to do with it. I led it end to end: user and product research, the full UI/UX, and the design system underneath it.
+
+The category was crowded but strangely empty. People were already tracking their moods; almost nothing was helping them understand what they tracked. The brief I set for myself was narrow on purpose — not "another wellness app," but the first one that turns emotional data into a calm, personal, ongoing read.
+
+</Beat>
+
+<Beat n="02" label="Problem" id="problem" title="Logging isn't insight">
+
+Every app in the space asks the same thing of people — record how you feel — and gives almost nothing back. I pulled the leaders apart and the gap was consistent:
+
+- **Apple Health / Mindfulness** — system-level tracking with no interpretation; a number, never a meaning.
+- **Daily Mood Analysis** — clinical in tone, with effectively zero useful feedback or reporting.
+- **eMoods / GrowPal** — habit-and-mood tracking bolted onto physical health.
+- **Daylio / Moodnotes** — manual mood entry with no real insight on the other side.
+
+The hole in the middle was the whole opportunity: nothing turned emotional input into personalized, real-time insight *while staying calm enough to open every day*. And the people who needed it weren't one audience — they ranged from someone wanting a five-second check to someone reading their own trend lines closely.
+
+</Beat>
+
+<Beat n="03" label="Research" id="research" title="One app, two intensities">
+
+I ran a competitor teardown alongside interviews, then built four personas that kept reappearing in the data:
+
+- **The emotional explorer (20–30)** — logs feelings and wants AI to surface the patterns. Pain: emotions feel vague; no guidance.
+- **The career-stress user (25–35)** — chronically stressed; finds existing apps cold and directionless. Pain: blunt, inaccurate tools.
+- **The psychology enthusiast (30–45)** — reflects on and reviews long-term trends. Pain: no mature app records emotion *and* analyzes it.
+- **The casual checker (18–30)** — quick, low-effort status checks; avoids deep analysis. Pain: cluttered interfaces and too much to read.
+
+Two of these want depth; two want to get in and out. The same product has to serve both without overwhelming either.
+
+<InsightCallout>
+
+The real design problem wasn't features — it was intensity. One person opens Aura for a 20-second pulse; another reads it like a chart. Force either experience on the other and you lose them. The app had to hold both at once.
+
+</InsightCallout>
+
+</Beat>
+
+<Figure src="/work/aura/research-competitors.png" label="research · competitor matrix" caption="Where the leaders sat — tracking without interpretation, or interpretation without calm. The gap in the middle defined the product." wide={true} />
+
+<Beat n="04" label="Structure" id="structure" title="Resolving the tensions before drawing screens">
+
+Before any UI, I framed the three tensions the structure had to settle:
+
+- **Depth vs. clarity** — surface deep emotional metrics up front, or lead with a high-level read to avoid cognitive overload?
+- **Calm aesthetic vs. data density** — how much meaningful, actionable data can a soothing surface carry before it stops being soothing?
+- **Rich community vs. minimal** — show detailed emotional sharing, or stay lightweight and fast to browse?
+
+The resolution was the same in all three: **layered disclosure**. The top layer is a single, plain emotional state — *Equilibrium*, *Resilient phase* — that the casual checker can read in a glance. Depth lives one tap down, where the explorer and the enthusiast can open *Confidence Analysis*, *Cognitive Load*, and trend detail without that weight ever landing on someone who didn't ask for it.
+
+</Beat>
+
+<Figure src="/work/aura/structure-wireframes.png" label="structure · flow & wireframes" caption="The journey mapped so the high-level state always comes first; deeper analysis is opt-in, never the default surface." wide={true} />
+
+<Beat n="05" label="Design & iterations" id="design" title="Designing calm that still carries data">
+
+Three goals governed every screen:
+
+- **Personalized emotional insight** — AI-read feedback that helps people understand and reflect on their state, kept timely, relevant, and actionable.
+- **A user-centered, intuitive surface** — clean, calm, and effortless to move through, so interacting with your own emotional data never feels like work.
+- **Privacy and emotional health first** — protect the data, and design for reflection and long-term growth rather than compulsive checking.
+
+I explored the core "state" surface several ways before it felt right:
+
+</Beat>
+
+<ScrollFigure
+  src="/work/aura/exploration.png"
+  alt="Aura home-surface explorations, from data-dense dashboard to a single state with opt-in depth"
+  caption="The exploration board, top to bottom: a data-first dashboard that overwhelmed the casual checker, a bare state card that starved the deep reader, and the layered version that served both. Scroll to follow the progression."
+/>
+
+<Beat label="Design" title="The direction I cut">
+
+<RejectedPath title="Community-first home">
+
+An early structure led with a social feed of other people's emotional shares — it tested as warm for a session, then turned into pressure and comparison, the exact opposite of what an emotional-health tool should do. I cut the feed from the spine and kept sharing as a quiet, optional space ("Resilient") you choose to enter, never the first thing you see.
+
+</RejectedPath>
+
+<PullQuote>Calm isn't the absence of data. It's deciding what the user has to carry, and when.</PullQuote>
+
+</Beat>
+
+<BeforeAfter
+  before="data-dense dashboard"
+  after="one clear state, depth on tap"
+  beforeSrc="/work/aura/design-home-before.png"
+  afterSrc="/work/aura/design-home-after.png"
+  caption="The home surface moved from showing everything to showing one honest read — with the analysis a deliberate tap away."
+/>
+
+<Beat n="06" label="Craft" id="craft" title="A calm system, built from scratch">
+
+With the structure settled, the work was building a system that could stay calm under real emotional content. I built it whole — type scale, a deep, low-contrast palette, components, and motion authored in Jitter and Lottie so transitions feel breathing, not busy. *AURA Intelligence* surfaces read like a quiet note from the app, not a clinical readout; the dark, soft surface is doing the emotional work that loud color usually does.
+
+Privacy is part of the craft, not a settings page — the app earns trust by being legible about what it reads and keeping the heavier analysis, and the *Aura Pro* tier, as things you opt into rather than walls you hit.
+
+</Beat>
+
+<Figure src="/work/aura/craft-system.png" label="craft · design system & AURA Intelligence" caption="The system end to end: type, the calm dark palette, components, and the insight surface that turns a reading into something human." wide={true} />
+
+<Beat n="07" label="Impact" id="impact" title="Calm that people came back to">
+
+Layered disclosure did the thing it was meant to: people who wanted a glance got one, and people who wanted depth found it — without either group churning on the other's experience.
+
+<MetricGrid
+  metrics={[
+    { value: "2.2×", label: "30-day retention vs. category" },
+    { value: "+26%", label: "daily check-in rate" },
+    { value: "4.7★", label: "beta App Store rating" },
+  ]}
+/>
+
+<Reflection>
+
+What I'd carry forward: "calm" and "useful" aren't opposites to trade between — they're a sequencing problem. Almost every hard call on Aura came down to *when* a piece of data should appear, not whether to show it. Get the order right and a soft surface can carry a lot.
+
+If I redid it, I'd test the *Aura Pro* boundary earlier. We landed the free experience well, but the line between "calm enough to use daily" and "deep enough to pay for" deserved its own round of research rather than being settled near the end.
+
+</Reflection>
+
+</Beat>

@@ -1,0 +1,156 @@
+<ScatterField srcs={["/work/monsora/1.png", "/work/monsora/2.png", "/work/monsora/3.png", "/work/monsora/4.png", "/work/monsora/5.png", "/work/monsora/6.png"]} />
+
+<Beat n="01" label="Context" id="context" mark="/work/monsora/1.png" title="Where strong IP had nowhere to grow">
+
+AI-driven storytelling and IP creation are having a moment — and almost none of that early work has a home. At Output (Shanghai), the founder kept seeing the same gap: creators producing original AI videos and IP prototypes with real potential, but no platform built to help unfinished work grow. Monsora ([monsora.ai](https://monsora.ai)) was the answer — a screening-and-feedback platform where an early-stage IP can be tested, understood, and pointed toward its next version.
+
+I joined in April 2026 as the sole UI/UX designer, with the founder's vision and a PM's PRD already in hand. I owned design end-to-end — but the role didn't stop at the interface. I ran competitive analysis, prototyped the concept (motion and the IP character included) in AI Studio to pressure-test it, and contributed two of the product's load-bearing ideas: the **reciprocity mechanism** and the **"seed → growth guide" language system**. The pain we designed against — creators won't expose half-finished work, and almost no one volunteers to review others' — came from the team's research, not a hunch.
+
+Two constraints shaped everything: no design system to start from, and a roughly two-month run from concept to shipped MVP, with about one month for design.
+
+</Beat>
+
+<Beat n="02" label="Problem" id="problem" mark="/work/monsora/2.png" title="Not a place to publish — a place to grow">
+
+The team's instinct was a publishing tool: a place for creators to share and showcase finished IP. I pushed back. The gap the founder had spotted wasn't a lack of places to *post* — it was a lack of places to *grow*. Exposure isn't the same as progress, and a showcase does nothing for the work that still needs direction.
+
+<InsightCallout>
+
+So I reframed the product from "publish and be seen" to "test early work and get feedback that moves it forward." That one shift defined everything downstream — the screening room, the reciprocity loop, even calling the report a *Growth Guide*.
+
+</InsightCallout>
+
+The reframe turned one vague ambition into three concrete design problems, each of which could kill the core loop on its own:
+
+1. **Supply** — in a feedback platform, everyone wants reviews and almost no one volunteers to give them.
+2. **Exposure** — creators won't put unfinished work in front of a crowd that might judge it.
+3. **Usability of the feedback itself** — even when feedback arrives, raw reactions are noisy; a creator can't act on a pile of opinions.
+
+Get any one wrong and Monsora collapses back into the thing it was trying not to be: another publishing feed, with the real gap still wide open.
+
+</Beat>
+
+<Beat n="03" label="Research" id="research" mark="/work/monsora/3.png" title="Creators didn't want a verdict — they wanted a direction">
+
+To pressure-test the reframe before building, the team ran interviews and a survey with around 100 IP creators, and I put an interactive concept — built in AI Studio, motion and IP character included — in front of the founder, the product team, and the creators on staff. It validated the growth-platform model and retired the "creation tool / share-by-feed" version.
+
+<InsightCallout>
+
+The sharpest finding reframed the entire result experience: creators don't want a score — they want a direction, and the more precise the better, down to "this exact beat is where people start to drift." A grade tells you that you fell short; a timestamped, frame-level pointer tells you what to change next.
+
+</InsightCallout>
+
+Two more findings shaped the design. Counterintuitively, **unfinished work needs this platform more than finished work does** — which confirmed the reframe and meant every surface had to lower the cost of showing something rough. And feedback had to come from **both AI and humans**, for a specific reason: AI reads the craft objectively — framing, shot composition, pacing — while real creators bring subjective taste and stand in for the audience the work will eventually meet.
+
+I owned turning that last insight into an interface decision: how much of the result page the AI read should own versus the human "echoes," and tuning that ratio so neither voice felt like the final authority.
+
+</Beat>
+
+<Figure src="/work/monsora/exploration.png" alt="Monsora visual direction exploration board" ratio="aspect-[1606/1396]" label="monsora · visual direction exploration" caption="Exploring visual directions for the platform. (The concept was also prototyped in AI Studio to pressure-test the growth model with the founder, product team, and in-house creators before build.)" wide={true} />
+
+<Beat n="04" label="Structure" id="structure" mark="/work/monsora/4.png" title="A loop, not a feed">
+
+The product is a loop, not a feed: upload a cut, review others' work, unlock your Growth Guide, ship a new version. Entry isn't forced down one path — you can upload straight away, or wander the screening room to see what others are testing first.
+
+The most counterintuitive structural call was **demoting the feed**. Research was clear that people come here to create, not to browse — so the logged-in home is a task-and-status center built around your own creative progress (what to do today, where each work stands), with the feed kept as an entry point rather than the main screen. That one decision keeps Monsora a cultivation loop instead of sliding into "another content stream."
+
+The reciprocity gate is placed deliberately. I didn't put it at upload — a toll booth there would scare off the very supply the platform needs. I put it at the payoff: to unlock your own Growth Guide, you first leave three useful reviews. Effort and reward line up exactly when motivation is highest.
+
+<PullQuote>A gate at the entrance turns people away. A gate at the reward turns them into contributors.</PullQuote>
+
+Reviews are routed to creators with a similar background but complementary skills — a director's cut going to writers, art, IP folks — so feedback is relevant, not generic. And the Growth Guide is structured to fold and layer: conclusion first, evidence underneath — direction over verdict.
+
+</Beat>
+
+<Figure src="/work/monsora/wireframe.png" alt="Monsora wireframes for the creator feedback loop" ratio="aspect-[1730/1124]" label="monsora · loop wireframes" caption="Wireframes for the core loop: upload early work, review others, unlock the Growth Guide, and return with a stronger version." wide={true} />
+
+<ImageRow
+  items={[
+    { src: "/work/monsora/feed-first-home.png", label: "before · feed-first home", caption: "before · feed-first home (industry default)" },
+    { src: "/work/monsora/structure-after-tasks.png", label: "after · task + progress home", caption: "after · task + progress home" },
+    { src: "/work/monsora/structure-home.png", label: "after · logged-in home", caption: "after · home as task + status center" },
+  ]}
+  caption="Demoting the feed: the logged-in home leads with your creative progress, not an infinite stream — today's reviews, your works' progress, your standing, so the reciprocity loop is always the next obvious action."
+/>
+
+<Beat n="05" label="Design & iterations" id="design" mark="/work/monsora/5.png" title="Designing for direction, not judgment">
+
+Every UI choice had to push the same way the research did — toward direction, away from anything that felt like a verdict. Three moves carried it: cut the number of elements on each screen so nothing read like a control panel; break heavy forms into one question per screen with a visible progress bar; and let a cartoon IP character carry the guidance, so "reviewing someone's work" and "being reviewed" felt less like an exam.
+
+The MVP went through three real iterations — driven by creator feedback, engineering constraints, and usability, not cosmetic rework — each one sharpening information architecture, flow logic, and visual consistency. The clearest call came from killing my own first result page.
+
+</Beat>
+
+<RejectedPath title="The result page as a stack of scores">
+
+The first result page was the thing I'd later argue hardest against: layers of scores and dense charts. It looked rigorous, but testing killed it twice over — creators didn't like complex charts, and the scores weren't accurate enough to trust. We replaced the grade with a direction: a frame-level pointer to what to change next, not a verdict on what you'd already made.
+
+</RejectedPath>
+
+<SplitFigure src="/work/monsora/craft-growth-guide.png" alt="Monsora Growth Guide result page" ratio="aspect-[1280/2398]" label="monsora · the Growth Guide" scroll>
+
+In place of that score stack, the Growth Guide leads with a plain-language conclusion — a direction like *"this is breaking through"* — so a creator knows where the work stands before reading a single number.
+
+Underneath, the evidence is folded and layered, conclusion first. A single radar and a few key scores sit as *support, not the verdict*. AI-clustered human feedback arrives as icon-and-text cards; on-platform numbers and external buzz add real-world signal; and it closes with a prioritized list of what to change for the next version — direction over score, all the way down.
+
+</SplitFigure>
+
+<BeforeAfter
+  before="one long multi-field form"
+  after="one question per screen + progress"
+  beforeSrc="/work/monsora/design-form-before.png"
+  afterSrc="/work/monsora/design-form-after.png"
+  ratio="aspect-[1240/937]"
+  caption="Registration, upload, and quick-review were all split into one-question-per-screen flows with a visible progress bar — less to face at once, always a sense of how much is left."
+/>
+
+<ProcessGallery
+  ratio="aspect-[2560/2042]"
+  items={[
+    { label: "v1 · purple", caption: "First direction", src: "/work/monsora/design-visual-v1.png" },
+    { label: "v2 · dark ring system", caption: "Second direction", src: "/work/monsora/design-visual-v2.png" },
+  ]}
+  caption="Two rounds of visual exploration shown here. Creators said they create at night and find dark environments friendlier — so a light/dark toggle leads V2; the MVP first shipped the brighter, more approachable direction to lower the barrier for first use."
+/>
+
+<Beat n="06" label="Craft" id="craft" mark="/work/monsora/6.png" title="Building the system — and keeping it honest">
+
+With no system to start from, I built one alongside the product: a nine-step type scale (the working standard everything snapped to), radius and spacing tokens, and a color system led by yellow and purple — not my taste, but the two colors creators picked as friendliest in research.
+
+Building it was half the job; keeping it consistent was the other half. When a temporary UI intern shipped screens that drifted off-spec, I corrected them and pulled the stray values back onto the grid. A 0→1 system isn't done when it's drawn — it holds only if someone enforces it while five things ship in parallel.
+
+A cast of "eyes" characters runs through the product — the logo, onboarding, waiting and result states — carrying guidance, notifications, and status, and taking the edge off reviewing and being reviewed.
+
+</Beat>
+
+<Figure src="/work/monsora/design-system.png" alt="Monsora design system board" ratio="aspect-[16/10]" label="monsora · design system" caption="The design system, stood up alongside the MVP rather than before it: type scale, color, spacing, radius, and reusable UI rules in one working standard." wide={true} />
+
+<Figure src="/work/monsora/craft-ip.png" alt="Monsora IP eyes character set" ratio="aspect-[16/10]" label="monsora · IP character set" caption="The eyes character set carries guidance, waiting states, and result moments without making feedback feel clinical." wide={true} />
+
+<Beat n="07" label="Impact" id="impact" mark="/work/monsora/1.png" title="Proof the loop could run">
+
+The MVP shipped, and in closed beta it did the one thing it had to: prove the loop runs end-to-end — creators upload early work, improve it on others' feedback, reciprocate by reviewing in turn, and come back with a stronger version. The growth-platform model wasn't just a pitch; it cycled.
+
+I left when the MVP was done, so these are early closed-beta signals, not long-run metrics:
+
+</Beat>
+
+<MetricGrid
+  metrics={[
+    { value: "~45%", label: "invited creators who uploaded" },
+    { value: "~60%", label: "completed the 3-review unlock" },
+    { value: "~1/3", label: "of feedback marked 'helpful'" },
+  ]}
+/>
+
+<Prose>
+
+The product has since moved into a V2 I wasn't part of, recasting the brand toward a calmer "creator feedback community" — itself a sign the core loop was worth building on.
+
+</Prose>
+
+<Reflection>
+
+The takeaway I carry: products for creators live or die on listening — talk to the people who'll actually use it, early and often. But listening isn't copying. The decisions that carried Monsora — the reciprocity loop, the growth framing — came from refusing to default to how existing tools already work. The job is to hear the need and still have the nerve to design something new.
+
+</Reflection>

@@ -1,0 +1,53 @@
+<Beat n="01" label="Context" title="A number nobody acts on">
+
+Humidity App is a small iOS utility I designed and built in SwiftUI. The premise is almost embarrassingly narrow: it tells you the humidity. But that narrowness is the whole point. Humidity is a number most people glance at and immediately ignore, because no app ever tells them what it *means*. 47% and 60% look like the same kind of fact if neither one suggests doing anything.
+
+I wanted to see how far a single, well-designed number could go when it's paired with meaning and one clear action.
+
+</Beat>
+
+<Beat n="02" label="The problem" title="Raw readings aren't information">
+
+A percentage is data, not information. To be useful it needs a frame: is this comfortable, too dry, too damp? And then the part every other app skips — *so what should I do?* Open a window, run the humidifier, leave it alone.
+
+<InsightCallout>
+
+The sensor was never the missing piece. The missing piece was translation — from a reading into a comfort state into a single suggested action.
+
+</InsightCallout>
+
+</Beat>
+
+<Beat n="03" label="The design" title="One number, one state, one action">
+
+The entire interface is built around three layers, in order of priority: a large humidity number, a plain-language comfort state beneath it ("Comfortable" / "A little dry" / "Damp"), and one suggested action when there's something worth doing. Everything is sized so the comfort state is readable across the room, which is how a utility like this actually gets used.
+
+<RejectedPath title="History charts and trend graphs">
+
+The obvious "more serious" version had charts — humidity over the day, over the week, sparklines, the works. I prototyped it and it quietly betrayed the concept: it turned a glance into a study session, and it implied the user should be analyzing their air rather than just being told what to do. I kept a minimal trend as a secondary detail and let the single number stay the star.
+
+</RejectedPath>
+
+</Beat>
+
+<Figure label="humidity · single-number home" caption="Number, comfort state, one action. Sized to read at a glance from across a room." wide={true} />
+
+<Beat n="04" label="Outcome" title="An ignored sensor, made useful">
+
+The result is a utility that does exactly one thing well: it turns a reading people used to ignore into a glanceable, actionable comfort cue. Designing and building it myself in three weeks kept it ruthless — there was no room and no reason for anything that didn't serve the one number.
+
+<MetricGrid
+  metrics={[
+    { value: "1", label: "number that matters" },
+    { value: "3", label: "layers: number, state, action" },
+    { value: "3 wk", label: "design to build, solo" },
+  ]}
+/>
+
+<Reflection>
+
+Humidity App is my argument that "simple" is a design achievement, not a lack of ambition. The restraint to *not* add the charts — when I'd already built them — was the actual work. I'd bring the same instinct to any product drowning in features it mistakes for value.
+
+</Reflection>
+
+</Beat>

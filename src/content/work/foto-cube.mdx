@@ -1,0 +1,65 @@
+<Beat n="01" label="Context" id="context" title="A screen you read at a glance, not one you operate">
+
+Foto Cube is a hardware consumer product for the North American market — a smart desktop display that turns a traditional digital photo frame into a context-aware home assistant, pulling photos, calendar, and tasks onto one always-on screen. I led the **UI/UX iterations and the AI feature interface design**: information architecture, the glanceable layout system, and interaction patterns tuned to how North American households actually live with a device like this.
+
+The category assumption was that this is a small tablet, so design it like a tablet app. Living with the product says otherwise. It sits on a kitchen counter, a living-room shelf, or a home-office desk; it's read by several people of different ages; and almost no one walks up to *operate* it. Information is consumed **passively, at a glance** — three seconds in passing, not a focused session. That single fact reframed the whole brief: the job wasn't to add features, it was to make the right things legible from across the room.
+
+<Figure src="/work/foto-cube/usage.png" label="context · where, who, how" caption="The real usage model: shared home spaces, multiple household members across ages, information consumed passively and at a glance — not through focused interaction." wide={true} />
+
+To pressure-test the layout against that behavior, I mapped expected visual attention as a glance-based heatmap — where the eye lands first on an always-on display in a shared room — and used it to decide what earns the top of the hierarchy.
+
+<Figure src="/work/foto-cube/heatmap.png" label="context · glance-based attention" caption="Warm overlays mark primary and secondary attention based on visual hierarchy and glance-based usage. Time-sensitive, high-frequency content has to win the first look." wide={true} />
+
+<PullQuote>If you have to walk over and tap to understand it, the design has already failed the room it lives in.</PullQuote>
+
+</Beat>
+
+<Beat n="02" label="Structure" id="structure" title="An information architecture built for the first three seconds">
+
+The structural work was deciding what a passive, shared, always-on screen should say first — and what it should keep quiet until asked. I organized the product around three rules. **Content prioritization:** time-sensitive and high-frequency information (today's date, the day's schedule, the next task) is surfaced first to support glance-based use. **Hierarchy:** core modules resolve into a clear primary, secondary, and peripheral structure, so the eye is never asked to rank things itself. **Modularity:** a modular card layout keeps the compact display flexible — photos, calendar, meal plan, and tasks each hold their own block without crowding.
+
+<Figure src="/work/foto-cube/ia.png" label="structure · information architecture" caption="Modules organized into primary / secondary / peripheral tiers, so a compact always-on display stays clear without the viewer doing the sorting." wide={true} />
+
+I settled that architecture in low fidelity first — flows and wireframes for every screen and state — before any visual styling, so the layout logic was proven on the glance test rather than decorated into one.
+
+<ScrollFigure
+  src="/work/foto-cube/wireframe.png"
+  alt="Foto Cube wireframe flow — calendar, photo, task, meal-plan and settings screens mapped as a connected flow"
+  caption="The wireframe flow: every screen and transition mapped before styling, so the architecture answered to glance-based use first. Scroll to follow the flow."
+/>
+
+<RejectedPath title="Design it like a phone app you operate">
+
+The fast path was to treat Foto Cube as a small tablet and port familiar phone-app patterns — dense navigation, tap-deep menus, settings everywhere. It would have looked sophisticated in a portfolio screenshot. I cut it. Phone patterns assume an engaged user holding the device a foot from their face; this screen is read across a kitchen at a glance by whoever's passing. Borrowing that interaction model would have buried the day's essentials under chrome built for focused, one-person use. So interaction got *lighter*, not richer — the home view does the work, and depth stays one deliberate step away.
+
+</RejectedPath>
+
+</Beat>
+
+<Beat n="03" label="Craft" id="craft" title="A calm system that reads well from across the room">
+
+With the structure settled, the craft was a design system that stays legible on an always-on home screen and adapts to the room it sits in. I built it around glanceable cards, a clear tab bar, and a set of swappable themes — a default light look, a dark mode, and several accent themes — so a household can match the device to its space without any module losing its hierarchy. Backgrounds, cards, tab states, popups, and the add-member and theme-entry flows were all specified as one coherent kit.
+
+<ScrollFigure
+  src="/work/foto-cube/design-system.png"
+  alt="Foto Cube design system — themes, cards, tab bar, popups and secondary-page components"
+  caption="The system: six themes (default, dark, and four accents), card and tab-bar states, popups, and secondary-page patterns — one kit that keeps hierarchy intact across every look. Scroll for the full system."
+/>
+
+The final UI carries the glance-first logic through every screen — week and month calendars, a thirty-day meal plan, color-coded family schedules, a clock-weather-activity widget, the photo display, and settings — each one readable in a passing look and only as detailed as it needs to be.
+
+<ScrollFigure
+  src="/work/foto-cube/final-ui.png"
+  alt="Foto Cube final UI across calendar, meal plan, tasks, family schedule, widgets, photo display and settings"
+  caption="The shipped surfaces: calendar (week / month), meal plan, color-coded family schedules, the clock-weather-activity widget, photo display, and settings. Scroll to walk the product."
+/>
+
+<Reflection>
+
+What I'd carry forward from Foto Cube: designing for a shared, always-on, glanceable screen is a different discipline than designing an app. The constraint that taught me the most wasn't the small display — it was that no one is paying full attention. Every decision had to survive a three-second read by someone who never asked to use it. That pushed me toward subtraction: fewer things competing for the first look, a clearer hierarchy, lighter interaction.
+
+If I took it further, I'd put the AI features through the same glance test more explicitly — designing not just what the assistant *can* surface, but the smallest, calmest moment in which it should speak up in a room full of people who are mostly just walking by.
+
+</Reflection>
+
+</Beat>

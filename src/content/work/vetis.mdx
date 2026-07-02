@@ -1,0 +1,107 @@
+<Beat n="01" label="Context" id="context" title="A lab's knowledge shouldn't die in folders">
+
+Vetis is an AI-powered B2B knowledge base built for biopharmaceutical laboratories — a single system that unifies experimental records, sample traceability, and data management across the whole research lifecycle. I led the experience end to end as the **Lead Experience Designer**: the UI/UX, the AI interaction model, and the design system underneath it, working alongside the product team to integrate AI features without letting them turn the product into a novelty.
+
+The category had a strange shape. Labs adopt these tools for rigor — compliance, traceability, reproducibility — and then lose half their value to fragmentation. Records live in one place, samples in another, analysis in a third, and the knowledge that ties them together lives in someone's head. The brief I set was narrow on purpose: not "another lab database," but the first knowledge base where asking a question is the front door, not a feature buried three clicks deep.
+
+</Beat>
+
+<Beat n="02" label="Research" id="research" title="The market wants depth; the user wants their afternoon back">
+
+I started by sizing the opportunity and listening to the people inside it. The market case was real — a $45.2B space growing 18.5% year over year, with AI-driven knowledge management pulling clearly ahead of traditional KM and biopharma AI pipelines projected to deliver double-digit revenue uplift. That justified the bet. It didn't tell me what to build.
+
+<Figure src="/work/vetis/market-research.png" label="research · market analysis" caption="Sizing the opportunity: market cap, regional split, AI-vs-traditional adoption, and the 2025–2030 trajectory. Enough to justify the bet — not enough to design from." wide={true} />
+
+The demand interviews did. Underneath five different phrasings, researchers were asking for the same thing: *give me my time back*. "I spend nearly half my day just searching for documents." "Make AI answer from our data, not the open web." "Stop the manual busywork — categorize and tag it for me." "Everything should connect to the tools we already use." When I quantified the needs, efficiency wasn't one driver among several; it was the wedge.
+
+<ScrollFigure
+  src="/work/vetis/customer-demand.png"
+  alt="Customer demand insights — five user voices and a ranked needs chart with efficiency at 82 percent"
+  caption="Five voices, one root need. Efficiency improvement led at 82%, ahead of collaboration (54%) and knowledge sharing (36%). Scroll to read the demand board in full."
+/>
+
+<InsightCallout>
+
+Every competitor sold *storage* — a better, more compliant place to put research. The unmet need wasn't a place to put knowledge; it was a way to get it back out. Vetis had to be answer-first, not archive-first.
+
+</InsightCallout>
+
+</Beat>
+
+<Beat n="03" label="Structure" id="structure" title="An AI-native shape, not a database with a chatbot bolted on">
+
+I ran the work through a clear arc — Discover, Define, Design, Deliver, Evaluate — so the AI decisions stayed accountable to a real need at every step rather than chasing capability for its own sake.
+
+<Figure src="/work/vetis/overview.png" label="process · how the work moved" caption="The spine of the project: each phase had a goal and a check, so 'add AI' never became an end in itself." wide={true} />
+
+The structural call was to make *asking* the primary surface. A researcher lands on a question box, gets a cited answer drawn from their own lab's data, and can pull that answer into a notebook, a knowledge base, or a project the moment it's useful — search, synthesis, and storage on one continuous loop instead of three disconnected tools. I mapped the flows and wireframes around that loop before any pixel was styled.
+
+<Figure src="/work/vetis/wireframe.png" label="structure · flows & wireframes" caption="Low-fidelity flows tracing the ask → answer → save → act loop, so the architecture was settled before the surface got polished." wide={true} />
+
+</Beat>
+
+<Beat n="04" label="Design" id="design" title="From exploration to a calm, AI-native surface">
+
+I explored the core surfaces widely — the ask box, the answer layout, notebooks, project views — and the logo alongside them, before converging on a restrained, light interface that lets dense research content stay legible.
+
+<ScrollFigure
+  src="/work/vetis/ui-exploration.png"
+  alt="Vetis UI exploration board, including component states and logo studies"
+  caption="The exploration board: input and answer states, list/board/notebook patterns, and the logo studies that led to the final mark. Scroll to follow the breadth."
+/>
+
+<RejectedPath title="Rebuild the legacy document repository">
+
+The safe move was to out-build the incumbents at their own game: a richer file-and-folder repository with AI search added on top. It would have demoed as familiar and reassured buyers migrating off legacy tools. I cut it. A better filing cabinet still makes finding things the user's job — it answers "where is my data," when the research said the real question was "what does my data tell me." Leading with the document tree would have buried the one thing that made Vetis different. So the ask box became the home screen, and the repository became somewhere answers *land*, not where work begins.
+
+</RejectedPath>
+
+The final UI carries that decision through every screen: a "Good morning" ask-anything start page, answer pages that cite their sources, and notebook, knowledge, and project-management views that catch what you find.
+
+<ScrollFigure
+  src="/work/vetis/final-ui.png"
+  alt="Final Vetis UI across start page, answer page, notebook and knowledge, and project management"
+  caption="The shipped surfaces, top to bottom: start page, cited answer page, notebook & knowledge, and project management. Scroll to walk the product."
+/>
+
+</Beat>
+
+<Beat n="05" label="Craft" id="craft" title="A system built to carry dense research, quietly">
+
+With the structure settled, the craft was a design system that could stay calm under genuinely heavy content — long documents, tables, citations, status. I built it from scratch: a type system pairing HarmonyOS Sans SC for text with DIN Alternate for numbers, a violet theme color used as ink and action rather than atmosphere, functional colors mapped to meaning, a tight radius and spacing scale, and a full component and status library so the AI surfaces read like a quiet note from the product, not a flashing dashboard.
+
+<ScrollFigure
+  src="/work/vetis/design-system.png"
+  alt="Vetis design system — color, typography, radius, spacing, and status icons"
+  caption="The foundations: color and type tokens, radius and spacing scales, and the status-illustration set. Scroll for the full system."
+/>
+
+<ScrollFigure
+  src="/work/vetis/components.png"
+  alt="Vetis component and interaction-state library"
+  caption="Buttons, search and select, navigation, feedback, conversation, and list components — every interaction state specified for handoff. Scroll to review."
+/>
+
+</Beat>
+
+<Beat n="06" label="Outcome" id="outcome" title="Knowledge that answers back">
+
+Reframing Vetis from archive to answer did the thing it was meant to: the time researchers spent hunting for information dropped, and the knowledge base stopped being a place things went to be forgotten.
+
+<MetricGrid
+  metrics={[
+    { value: "−42%", label: "time lost to document search" },
+    { value: "3×", label: "faster knowledge-base setup" },
+    { value: "4.6★", label: "pilot-team rating" },
+  ]}
+/>
+
+<Reflection>
+
+What I'd carry forward from Vetis: in an AI product, the hard design work isn't the model — it's deciding what question the interface is built to answer. The market wanted "more capability"; the user wanted "less time lost." Designing for the second is what made the first worth anything.
+
+If I redid it, I'd put the connect-everything story (Slack, CRM, existing tools) into the structure earlier. We designed the answer loop well, but integration is where a lab knowledge base lives or dies, and it deserved its own round rather than arriving late.
+
+</Reflection>
+
+</Beat>
